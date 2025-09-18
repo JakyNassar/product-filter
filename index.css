@@ -1,0 +1,66 @@
+#search-input{
+    padding: 10px;
+    border: none;
+    background-color: #eee;
+    border-bottom: 2px solid #333;
+}
+#search-button{
+    padding: 10px;
+    background-color: #333;
+    color: white;
+}
+.buttons{
+    margin-top: 20px;
+}
+.button{
+border:2px solid #3aa19b ;
+border-radius: 15px;
+padding: 10px 20px;
+background-color:transparent ;
+color: #3aa19b;
+}
+.products{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 600px;
+    margin-top: 50px;
+}
+.card{
+    width: 25%;
+   
+    background-color: #3aa19b;
+    padding: 10px;
+}
+.card h3 , p{
+    text-align: center;
+    
+}
+.hide{
+    display: none;
+}
+
+.card .img-wrapper img{
+    width: 100%;
+}
+@media(max-width:720px){
+    .product{
+        flex-direction: column;
+      width: 500px;
+    }
+    .card .img-wrapper img{
+        width: 100%;
+    }
+    .products .card{
+        width: 60%;
+       
+      
+    }
+   
+}
+.active{
+    background-color: #3aa19b;
+    color: white;
+   
+}
+
